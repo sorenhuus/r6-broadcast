@@ -23,7 +23,11 @@ Goal: from a Siege match replay, produce a broadcast-style video. The software c
 ## Open questions
 
 - Replay viewer keybinds for player switching and third person. These are read from `GameSettings.ini` or set during calibration.
-- Anti-cheat: capture sends synthetic keystrokes to the game window. They're menu and spectator inputs only, but the BattlEye risk isn't zero. `--multipass` reduces the inputs to one per pass.
+- Anti-cheat: capture sends synthetic keystrokes to the game window. They're menu and spectator inputs only. **Resolved 2026-12-18:** Ubisoft approved automation as long as we don't cheat online. See [docs/ubisoft-permission.md](docs/ubisoft-permission.md).
+
+## Status (2026-12-18): capture unblocked
+
+Ubisoft approved automating the official replay viewer (see [docs/ubisoft-permission.md](docs/ubisoft-permission.md)). Next: first one-round capture test on a Windows machine.
 
 ## Status (2026-10-25): paused
 
